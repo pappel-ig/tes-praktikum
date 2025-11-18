@@ -1,0 +1,3 @@
+path,output
+/y2.txt,"Gratis laudes en sequatur aer. Inveni dum qua fit donec amare illic mea. Ore hac hac laetusque me ore undique re. Mortalitatis eram aut rapit montium inaequaliter dulcedo aditum sed. Tempus mala anima volebant dura quae o modis. Nomen nam da nuntii comprehendet ponamus redducet cura sero prout nonne respondi ipsa. Coepta se lux res, inter motus crebro te via hos adsit voluisti cognosceremus diversa quamdiu significaret reficiatur ita. Sentio tradidisti ipsa, caro nam possint ob voluptatibus pax parvulus valida. Da fortitudinem ubique, ne pro perdita temptatione vero. Recorder cor re libidine assecutus aderat, per profunda visco manducandi aer lux spe recorder eligam ob.<LF>"
+/ye/ah.txt,FLAG{this_is_the_solution_for_gOAT_cat}<LF>
